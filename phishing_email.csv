@@ -1,0 +1,9 @@
+text,label
+"Your account has been suspended. Click here immediately.",phishing
+"Meeting scheduled tomorrow at 10 AM.",safe
+"Verify your bank details now.",phishing
+"Happy Birthday! Have a great day.",safe
+"Claim your reward by clicking this link.",phishing
+"Project discussion at 3 PM today.",safe
+"Your password has expired. Update now.",phishing
+"Lunch meeting tomorrow.",safe
